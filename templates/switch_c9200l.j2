@@ -8,6 +8,8 @@ interface {{ intf.name }}
  no shutdown
 !
 {% endfor %}
+ip routing
+!
 router ospf {{ ospf.process_id }}
  router-id {{ ospf.router_id }}
 {% for net in ospf.networks %}
