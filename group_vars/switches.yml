@@ -3,7 +3,7 @@ device_hostname: SW-C9200L-G2
 
 vlans:
   - vlan_id: 10
-    name: ADMIN
+    name: Redes4
   - vlan_id: 20
     name: INVITADOS
 
